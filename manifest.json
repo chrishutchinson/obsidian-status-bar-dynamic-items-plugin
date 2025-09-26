@@ -1,0 +1,9 @@
+{
+	"id": "status-bar-dynamic-items-plugin",
+	"name": "Status Bar Dynamic Items",
+	"version": "1.0.0",
+	"minAppVersion": "1.9.12",
+	"description": "Add customizable status bar items with dynamic templates for dates, time, note info, progress bars, and more.",
+	"author": "Chris Hutchinson <github.com/chrishutchinson>",
+	"isDesktopOnly": true
+}
